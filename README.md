@@ -1,142 +1,41 @@
-<!-- Banner: upload banner.png to this repo, or swap src for a hosted URL -->
-<img src="./banner.png" alt="Nik Farees" width="100%" />
+<a href="https://fareeslab.dev"><img src="./assets/boarding-pass.svg" alt="Boarding pass for Nik Farees, software engineer in Kuala Lumpur. From idea to live." width="100%" /></a>
 
-# Backend Developer: Laravel & Next.js
+Hi, I'm Nik Farees, a software engineer in Kuala Lumpur. I build business systems from database design to launch, mostly with Laravel, Python and Next.js, and lately I connect them to AI chat through MCP. I studied Software Engineering at UniKL MIIT. On my own time I build things like an AI maths tutor that works offline.
 
-Backend developer working mainly in Laravel and Filament. That's what powers the management systems and admin platforms I build. On the frontend side I use Next.js when a project needs one. Between the two I've shipped 3+ management systems and a real-time auction platform serving 100+ concurrent users, plus the Docker setup and CI/CD pipelines behind them. Software Engineering grad from UniKL MIIT (CGPA 3.81).
+### Work
 
-<img src="./assets/divider.svg" width="100%" height="3" alt="" />
+<p align="center">
+  <a href="https://fareeslab.dev/projects/school-supplies-marketplace"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-marketplace-dark.svg" /><img src="./assets/stamp-marketplace-light.svg" alt="School supplies marketplace: RM 1M+ in sales in 5 weeks" width="24%" /></picture></a>
+  <a href="https://fareeslab.dev/projects/cikgu-offline"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-cikgu-dark.svg" /><img src="./assets/stamp-cikgu-light.svg" alt="Cikgu Offline: 2nd place, Agentic AI Challenge 2026" width="24%" /></picture></a>
+  <a href="https://fareeslab.dev/projects/ai-chat-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-ai-chat-dark.svg" /><img src="./assets/stamp-ai-chat-light.svg" alt="AI chat for business systems: every tool is read-only" width="24%" /></picture></a>
+  <a href="https://fareeslab.dev/projects/online-auction-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-auction-dark.svg" /><img src="./assets/stamp-auction-light.svg" alt="Car auction platform: 100+ live bidders at once" width="24%" /></picture></a>
+</p>
+
+- **[School supplies marketplace](https://fareeslab.dev/projects/school-supplies-marketplace)**: parents buy a school's booklist, vendors pack it and couriers deliver. I built it solo.
+- **[Cikgu Offline](https://fareeslab.dev/projects/cikgu-offline)**: an AI maths tutor for SPM students that runs on a laptop with the Wi-Fi off.
+- **[AI chat for business systems](https://fareeslab.dev/projects/ai-chat-mcp)**: staff and customers ask about their own data, and every tool checks who is asking.
+- **[Car auction platform](https://fareeslab.dev/projects/online-auction-platform)**: a live auction console for 100+ bidders at once.
+
+All 15 projects are in [my passport](https://fareeslab.dev/#work).
 
 ### Stack
 
-<details>
-<summary><strong>Languages</strong></summary>
-<br>
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-</details>
-
-<details>
-<summary><strong>Backend</strong></summary>
-<br>
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Filament](https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logo=laravel&logoColor=black)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-
-</details>
-
-<details>
-<summary><strong>Frontend</strong></summary>
-<br>
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-</details>
-
-<details>
-<summary><strong>DevOps</strong></summary>
-<br>
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-</details>
-
-<details>
-<summary><strong>Database</strong></summary>
-<br>
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-</details>
-
-<img src="./assets/divider.svg" width="100%" height="3" alt="" />
+**Backend:** Laravel, Filament, Python, FastAPI, REST APIs<br />
+**Frontend:** Next.js, React, TypeScript<br />
+**Data:** MySQL, MariaDB, PostgreSQL, Supabase, Redis<br />
+**Shipping:** Docker, GitHub Actions, Linux, Cloudflare
 
 ### Live Stats
 
 <table>
 <tr>
-<td valign="top" width="50%">
-
-<img src="https://github-stats-extended.vercel.app/api?username=NikFarees&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" width="100%" />
-
-</td>
-<td valign="top" width="50%">
-
-<img src="https://streak-stats.demolab.com/?user=NikFarees&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" width="100%" />
-
-</td>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=NikFarees&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=D9BE7A&icon_color=D9BE7A&ring_color=D9BE7A&text_color=F0F6FC" /><img src="https://github-stats-extended.vercel.app/api?username=NikFarees&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=7E1F33&icon_color=7E1F33&ring_color=7E1F33&text_color=2A0E15" alt="GitHub stats" width="100%" /></picture></td>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=NikFarees&hide_border=true&background=00000000&ring=D9BE7A&fire=D9BE7A&stroke=6E5552&sideNums=D9BE7A&currStreakNum=F0F6FC&currStreakLabel=F0F6FC&sideLabels=F0F6FC&dates=9198A1" /><img src="https://streak-stats.demolab.com/?user=NikFarees&hide_border=true&background=00000000&ring=7E1F33&fire=7E1F33&stroke=D4BFA8&sideNums=7E1F33&currStreakNum=2A0E15&currStreakLabel=2A0E15&sideLabels=2A0E15&dates=6E5552" alt="GitHub streak" width="100%" /></picture></td>
 </tr>
 </table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NikFarees/NikFarees/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NikFarees/NikFarees/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/NikFarees/NikFarees/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-217%20hrs%2033%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-219%20hrs%2058%20mins-blue?style=flat)
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 19 hrs 43 mins (94.09%)
-
-✍️ 13,888 lines written by AI, 519 lines written by hand (96.4% AI-written)
-
-🔤 376,688,848 Input Tokens, 896,600 Output Tokens
-
-💵 $1294.91 Estimated AI Cost This Week
-
-🧠 29 AI Sessions, 361 AI Prompts
-
-Opus                     9,357 lines         ████████████████░░░░░░░░░   65.96 % 
-Sonnet                   4,829 lines         █████████░░░░░░░░░░░░░░░░   34.04 % 
-Claude-Code              0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 96.4% of written lines came from AI
-📄 Detailed Prompter — average 970 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🚀 High AI Trust — 4.2% of changed lines were hand-edited
-```
-
-**I Mostly Code in PHP** 
-
-```text
-PHP                      22 repos            █████████░░░░░░░░░░░░░░░░   37.93 % 
-TypeScript               9 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.52 % 
-JavaScript               4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
-Blade                    4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
-Dart                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
-```
-
-
-
-
- Last Updated on 02/08/2026 03:39:26 UTC
-<!--END_SECTION:waka-->
-
-<img src="./assets/divider.svg" width="100%" height="3" alt="" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NikFarees/NikFarees/output/github-contribution-grid-snake-dark.svg" /><img src="https://raw.githubusercontent.com/NikFarees/NikFarees/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" width="100%" /></picture>
 
 ### Contact
 
-[![Website](https://img.shields.io/badge/fareeslab.dev-24292F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fareeslab.dev)
-[![LinkedIn](https://img.shields.io/badge/nikfarees-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nikfarees)
-[![Email](https://img.shields.io/badge/nfarees.faizal@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nfarees.faizal@gmail.com)
+[Portfolio](https://fareeslab.dev) &nbsp;&nbsp; [Resume (PDF)](https://fareeslab.dev/docs/Nik-Farees-Resume.pdf) &nbsp;&nbsp; [LinkedIn](https://linkedin.com/in/nikfarees) &nbsp;&nbsp; [nfarees.faizal@gmail.com](mailto:nfarees.faizal@gmail.com)
