@@ -19,8 +19,8 @@ jobs:
         with:
           github_user_name: NikFarees
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#C9A961&color_dots=#ebedf0,#ecc9c6,#cf8a8f,#a3465a,#561020
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#D9BE7A&color_dots=#161b22,#4a1522,#7E1F33,#B5525F,#E39A9F
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
